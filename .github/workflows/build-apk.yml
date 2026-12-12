@@ -20,7 +20,7 @@ jobs:
           gradle-version: '8.9'
       - name: APK oluştur
         run: |
-          gradle assembleDebug
+          gradle clean assembleDebug
           mkdir -p app/build/outputs/apk/termovex
           cp app/build/outputs/apk/debug/app-debug.apk app/build/outputs/apk/termovex/termovex.apk
       - name: TERMOVEX APK dosyasını yükle
