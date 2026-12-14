@@ -27,6 +27,6 @@ jobs:
       - name: TERMOVEX APK dosyalarını yükle
         uses: actions/upload-artifact@v4
         with:
-          name: termovex-1.4.97-apk
+          name: termovex-1.4.100-apk
           path: app/build/outputs/apk/termovex/*.apk
           if-no-files-found: error
