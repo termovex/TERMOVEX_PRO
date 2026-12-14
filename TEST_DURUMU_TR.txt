@@ -1,0 +1,22 @@
+TERMOVEX 1.4.95 TEMELİ – USTA İLK KURULUM GÜNCELLEMESİ
+TEST VE DOĞRULAMA DURUMU
+
+KONTROL EDİLENLER
+- Usta HTML içindeki 6 gömülü JavaScript bloğu Node.js sözdizimi kontrolünden geçti.
+- Simüle edilmiş arayüz testinde ilk açılışta yalnızca bağlantı kodu ekranının açıldığı, kod doğrulandıktan sonra yeni şifre/şifre onayı alanının geldiği ve sonraki açılışta yalnızca kişisel şifre istendiği kontrol edildi.
+- Simüle edilmiş bağlantı testinde ana tablet kaynaklı aynı personel odası kabul edildi; ana tablet kaynaklı personel kaydı bulunmayan kod reddedildi.
+- Ana tabletin `index.html` dosyasındaki giriş ve yönetici şifresi mantığı değiştirilmedi. Yalnızca personel kodunu gönderme mesajının açıklama metni yeni ilk-açılış ekranına göre güncellendi.
+- Cloudflare Worker'ın `src/index.js` dosyası değiştirilmedi.
+- Java kaynağına sözdizimi/ayraç kontrolü uygulandı; Java parser hatası bulunmadı.
+
+HENÜZ DOĞRULANMAYANLAR
+- Bu çalışma ortamında Android SDK ve Gradle kurulu olmadığından APK derlenmedi.
+- APK gerçek Android telefona/tablete kurulup denenmedi.
+- Gerçek Cloudflare Worker ve ana tablet ile uçtan uca ilk eşleştirme testi yapılmadı.
+- Gerçek cihazda açılış, şifre oluşturma, çevrimdışı giriş ve canlı yetki/iş güncelleme testleri henüz yapılmadı.
+
+KURULUM ÖNCESİ ÖNEMLİ NOT
+Bu paket özellikle 1.4.95 kaynak kodu temel alınarak hazırlandı; 1.4.96–1.4.109 sürümlerinde eklenmiş olabilecek diğer değişiklikleri içermez. Usta varyantının versionCode değeri Android'in 1.4.109 sürüm düşürme engeline takılmaması için 249 yapıldı; bu, veri şeması uyumluluğunun kanıtlandığı anlamına gelmez. Mevcut 1.4.109 Usta cihazına kurmadan önce yerel verileri/yedekleri koruyun ve önce yedekli bir test cihazında deneyin.
+
+İLK EŞLEŞTİRME ÖN KOŞULU
+Ana tablette Personel Yetki ve Ata bölümünden kişisel bağlantı kodu oluşturulduktan sonra ana tabletin internet senkronizasyonu çalıştırılmalıdır. Usta uygulaması kodu, sunucuda ana tablet tarafından yayımlanmış aynı personele ait şifreli kayıt bulunduğunda kabul eder.
