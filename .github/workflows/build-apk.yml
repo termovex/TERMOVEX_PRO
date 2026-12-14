@@ -20,8 +20,7 @@ jobs:
           gradle-version: '8.9'
       - name: Ana tablet ve Usta APK dosyalarını oluştur
         run: |
-          gradle clean assembleTabletDebug assembleUstaDebug
-          mkdir -p app/build/outputs/apk/termovex
+gradle clean assembleTabletDebug assembleUstaDebug --stacktrace --info          mkdir -p app/build/outputs/apk/termovex
           cp app/build/outputs/apk/tablet/debug/app-tablet-debug.apk app/build/outputs/apk/termovex/termovex-ana-tablet.apk
           cp app/build/outputs/apk/usta/debug/app-usta-debug.apk app/build/outputs/apk/termovex/termovex-usta.apk
       - name: TERMOVEX APK dosyalarını yükle
