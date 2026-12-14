@@ -18,14 +18,15 @@ jobs:
         uses: gradle/actions/setup-gradle@v4
         with:
           gradle-version: '8.9'
-      - name: APK oluştur
+      - name: Ana tablet ve Usta APK dosyalarını oluştur
         run: |
-          gradle clean assembleDebug
+          gradle clean assembleTabletDebug assembleUstaDebug
           mkdir -p app/build/outputs/apk/termovex
-          cp app/build/outputs/apk/debug/app-debug.apk app/build/outputs/apk/termovex/termovex.apk
-      - name: TERMOVEX APK dosyasını yükle
+          cp app/build/outputs/apk/tablet/debug/app-tablet-debug.apk app/build/outputs/apk/termovex/termovex-ana-tablet.apk
+          cp app/build/outputs/apk/usta/debug/app-usta-debug.apk app/build/outputs/apk/termovex/termovex-usta.apk
+      - name: TERMOVEX APK dosyalarını yükle
         uses: actions/upload-artifact@v4
         with:
-          name: termovex-apk
-          path: app/build/outputs/apk/termovex/termovex.apk
+          name: termovex-1.4.93-apk
+          path: app/build/outputs/apk/termovex/*.apk
           if-no-files-found: error
