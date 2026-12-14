@@ -1,0 +1,29 @@
+plugins {
+    id 'com.android.application'
+}
+android {
+    namespace 'com.termovex.pro'
+    compileSdk 35
+
+    defaultConfig {
+        applicationId 'com.termovex.pro'
+        minSdk 26
+        targetSdk 35
+        versionCode 239
+        versionName "1.4.100"
+    }
+    flavorDimensions += "edition"
+    productFlavors {
+        tablet {
+            dimension "edition"
+            resValue "string", "app_name", "Termovex Pro"
+            resValue "bool", "tvx_staff_build", "false"
+        }
+        usta {
+            dimension "edition"
+            applicationIdSuffix ".usta"
+            resValue "string", "app_name", "Termovex Usta"
+            resValue "bool", "tvx_staff_build", "true"
+        }
+    }
+}
