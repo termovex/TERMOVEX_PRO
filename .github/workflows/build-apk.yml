@@ -1,4 +1,4 @@
-name: TERMOVEX APK Build
+name: TERMOVEX 1.4.95 Usta Şifre Önce APK Build
 on:
   workflow_dispatch:
   push:
@@ -18,15 +18,12 @@ jobs:
         uses: gradle/actions/setup-gradle@v4
         with:
           gradle-version: '8.9'
-      - name: Ana tablet ve Usta APK dosyalarını oluştur
+      - name: Yalnızca Usta APK dosyasını oluştur
         run: |
-          gradle clean assembleTabletDebug assembleUstaDebug
-          mkdir -p app/build/outputs/apk/termovex
-          cp app/build/outputs/apk/tablet/debug/app-tablet-debug.apk app/build/outputs/apk/termovex/termovex-ana-tablet.apk
-          cp app/build/outputs/apk/usta/debug/app-usta-debug.apk app/build/outputs/apk/termovex/termovex-usta.apk
-      - name: TERMOVEX APK dosyalarını yükle
+          gradle clean assembleUstaDebug
+      - name: TERMOVEX Usta APK dosyasını yükle
         uses: actions/upload-artifact@v4
         with:
-          name: termovex-1.4.103-apk
-          path: app/build/outputs/apk/termovex/*.apk
+          name: termovex-1.4.95-usta-sifre-once-apk
+          path: app/build/outputs/apk/usta/debug/app-usta-debug.apk
           if-no-files-found: error
