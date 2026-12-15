@@ -1,29 +1,48 @@
-name: TERMOVEX 1.4.95 Usta Şifre Önce APK Build
+
+name: TERMOVEX 1.4.97 - Tablet ve Usta APK Build
+
 on:
   workflow_dispatch:
   push:
     branches: [ main ]
+
+permissions:
+  contents: read
+
 jobs:
   build:
     runs-on: ubuntu-latest
+
     steps:
       - name: Kaynak kodu indir
         uses: actions/checkout@v4
+
       - name: Java 17 kur
         uses: actions/setup-java@v4
         with:
           distribution: temurin
           java-version: '17'
+
       - name: Gradle 8.9 kur
         uses: gradle/actions/setup-gradle@v4
         with:
           gradle-version: '8.9'
-      - name: Yalnızca Usta APK dosyasını oluştur
+
+      - name: Tablet ve Usta APK dosyalarını oluştur
         run: |
-          gradle clean assembleUstaDebug
-      - name: TERMOVEX Usta APK dosyasını yükle
+          gradle clean assembleTabletDebug assembleUstaDebug
+
+      - name: TERMOVEX Tablet APK yükle
         uses: actions/upload-artifact@v4
         with:
-          name: termovex-1.4.95-usta-sifre-once-apk
+          name: TERMOVEX-1.4.97-TABLET-APK
+          path: app/build/outputs/apk/tablet/debug/app-tablet-debug.apk
+          if-no-files-found: error
+
+      - name: TERMOVEX Usta APK yükle
+        uses: actions/upload-artifact@v4
+        with:
+          name: TERMOVEX-1.4.97-USTA-APK
           path: app/build/outputs/apk/usta/debug/app-usta-debug.apk
           if-no-files-found: error
+
