@@ -1,0 +1,24 @@
+TERMOVEX 1.4.95 TEMELİ – USTA İLK KURULUM AKIŞI
+
+1. Ana tablette Personel Yetki ve Ata bölümünde personel hesabı, şifre ve yetkileri kaydedin.
+2. Aynı personel kartından kişisel bağlantı kodunu oluşturun ve yalnızca ilgili ustaya gönderin.
+3. Ana tablette internet senkronizasyonunu çalıştırın. Usta kodu, ana tabletin personel odasına yazılmış veriyi görmeden doğrulanmaz.
+4. Usta APK'yı açın. İlk ekranda doğrudan kendi kişisel şifresini iki kez girerek oluştursun. Ana tablet yönetici PIN'i veya şifresi istenmez.
+5. Şifre kaydedildikten sonraki ekranda kendisine gönderdiğiniz kişisel TVXNET1 bağlantı kodunu girsin. Kod Cloudflare'da doğrulanmadan program açılmaz.
+6. Eşleştirme tamamlandıktan sonraki açılışlarda yalnızca kendi şifresi sorulur. Giriş sonrasında yetkiler ve kendisine atanmış işler internet üzerinden otomatik güncellenir.
+
+SENKRONİZASYON
+- İlk oturum açıldığında anında senkronizasyon başlar.
+- Uygulama açıkken yaklaşık 60 saniyede bir yinelenir; ana tablette değiştirilen yetki listesi ve atanmış işler başarılı eşitleme sonunda açık oturuma da uygulanır.
+- Uygulama yeniden öne geldiğinde ve internet geri geldiğinde tekrar denenir.
+- Uygulama tamamen kapalıyken anlık arka plan senkronizasyonu garanti edilmez.
+
+GÜVENLİK / KAPSAM
+- Ana tablet uygulaması `index.html` ve kendi giriş akışını kullanmaya devam eder.
+- Usta flavor'ı `index_usta.html` üzerinden ayrı giriş akışı kullanır.
+- Ustanın kendi oluşturduğu şifre telefonda PBKDF2 hash olarak saklanır. Bağlantı kodu yalnızca ilk kurulum adımında girilir; başarılı doğrulamadan sonra yerel Android uygulamasının özel SharedPreferences alanında korunur.
+- Usta yalnızca kendi personel odasına erişir; ana işletme kodu kullanılmaz.
+- Cloudflare Worker dosyaları değiştirilmedi.
+
+TEST DURUMU
+Bu kaynak pakette JavaScript statik kontrolleri ve dosya/paket tutarlılığı ayrıca kontrol edilecektir. Android APK'nın başarıyla derlenmesi ve fiziksel cihazda uçtan uca Cloudflare eşleştirmesi, yalnızca gerçek Android SDK/Cloudflare hesabı ve ana tablet bağlantısı bulunan ortamda doğrulanabilir.
