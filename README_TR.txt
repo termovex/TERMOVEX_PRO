@@ -1,146 +1,22 @@
-TERMOVEX 1.4.68 GÜNCELLEMESİ
-- Tedarikçi Fiyatları başlığı Parça Fiyatları başlığıyla aynı puntoya getirildi.
-- Model / Malzeme türü hücresindeki yeşil alt açıklamalar kaldırıldı.
-- Yalnızca Geliş Fiyatı altında kırmızı KDV DAHİL etiketi bırakıldı.
-- Geliş fiyatını güncelle düğmesi küçültülerek Tedarikçi Fiyatları başlığının sağına alındı; birden fazla fiyat varsa güncellenecek kayıt seçtiriliyor.
-- Servis fiyatı gir düğmesi Servis Fiyatı tutarının altına taşındı.
-- Teknik Servis Formu Listeleri bölümündeki işlem düğmesi “Tamamlandı” olarak adlandırıldı; tıklandığında kayıt aktif listeden çıkarılıp doğrudan Arşiv’e taşınır.
-- Otomatik ve manuel normal yedeklerde tarihli dosya adı kullanılır; en yeni 3 normal yedek korunur, daha eskileri temizlenir. Güncelleme yedekleri ayrı adlandırıldığında temizleme dışında tutulur.
+TERMOVEX PRO 1.4.21
 
-TERMOVEX 1.4.67 - Parça fiyatı ekranında Parça Fiyatları/Tedarikçi Fiyatları bölümü Fiyat Kataloğu alanının üstüne alındı. Geliş fiyatının altında kırmızı KDV DAHİL etiketi gösterilir; servis fiyatı aynı punto ve kalınlıktadır. Servis fiyatı düzenleme işlemi İşlem sütununa taşındı.
+Bu kaynak pakette: İşletme özeti/Hızlı İşlemler ana sayfa sıralaması, muhasebe alacak bloklarının tam genişlikte dikey yerleşimi, Kombi ve Klima sık gelen şikâyet listeleri ve arıza kataloğu için Excel içe aktarma desteği bulunur.
 
-TERMOVEX 1.4.66 güncellemesi:
-- Hizmet Tamamlandı işlemi servis kaydını aynı işlemde aktif listeden kaldırıp doğrudan Hizmeti Tamamlananlar Arşivi'ne taşır.
-- Ana sayfa Hızlı İşlemler kısayolu tam adıyla Teknik Servis Formu olarak gösterilir.
-- Vaillant ecoTEC pure VMW 236/7-2 ve VMW 286/7-2 için üretici montaj/bakım kılavuzundan 32 model-özel arıza kodu eklenir.
+Sık gelen şikâyetler Ayarlar ve Yedekleme > Sık Gelen Şikâyet Listeleri bölümünden düzenlenir. Her satır bir şikâyet olarak kaydedilir.
 
-TERMOVEX 1.4.65 - Arayüz ve servis arşivi güncellemesi
-- İkinci el cihaz ekleme ve cihaz listeleri başlıkları renkli/büyük hale getirildi.
-- Müşteriler listesi profesyonel açılır-kapanır bölüme taşındı.
-- Hızlı işlemlerde Teknik Servis kısayolu TSF olarak adlandırıldı.
-- Teknik Servis Formu listeleri açılır-kapanır; tamamlanan hizmetler arşivlenir ve arşivden geri alınabilir.
-- Hesap makinesi ekranına yumuşak renkli tasarım eklendi.
-- Hizmet dağılımı pasta grafiği için kategori eşleştirme yedeği eklendi.
-- Personel bölümündeki Usta / Teknisyen Ata başlığı büyütüldü ve renklendirildi.
+Arıza kodları içe aktarımı Kombi veya Klima arıza sayfasındaki “Excel'den arıza kodu ekle” panelindedir. .xlsx ve .csv desteklenir. Başlıklarda Marka, Model ve Arıza Kodu zorunludur. İsteğe bağlı Cihaz Türü sütunu tek Excel dosyasından hem Kombi hem Klima kayıtlarını ayırabilir. .xls dosyalarını önce .xlsx olarak kaydedin.
 
-TERMOVEX 1.4.62 – TAM KAYNAK PROJE
+Uygulama adı TERMOVEX. Sürüm: 1.4.21 (versionCode 161).
 
-1.4.62 YAKLAŞAN ÖDEMELER LİSTE DÜZENLEMESİ
-- Süresiz Ödemeler listesi, Sosyal Medya Ödemeleri listesiyle yan yana yerleştirildi.
-- Ödenecekler, Ofis Ödemeleri, Sosyal Medya Ödemeleri ve Süresiz Ödemeler başlıkları aynı yazı boyutunda düzenlendi.
-- Üstteki listeler ile alttaki listeler arasına 2 cm boşluk eklendi.
-- Her ödeme listesi başlığına farklı renk verildi.
+GitHub deposunun kökünde tvx117 klasörünün içeriği bulunmalıdır. .github klasörünü atlamayın. GitHub Actions > TERMOVEX APK Build > Run workflow ile termovex.apk üretin.
 
-TERMOVEX 1.4.50 – TAM KAYNAK PROJE
-
-1.4.50 RANDEVU EKRANI DÜZENLEMESİ
-- Ana sayfadaki Randevu Listesi bölümünde yalnızca Bugün ve Yarın filtreleri bulunur; Tümü ve Tarih Aralığı kaldırılmıştır.
-- Randevular sekmesinde Tarih Aralığı ve Tümü düğmeleri Kaydedilen Randevular başlığının yanına taşınmıştır.
-- Tarih Aralığı düğmesi başlangıç/bitiş tarih alanlarını açar; Tarih Aralığını Uygula seçilen aralığı uygular.
-- Randevu kayıtlarının saklanma ve yedekleme yapısı değiştirilmemiştir.
+Mevcut uygulamayı kaldırmadan üzerine güncelleyin. Güncellemeden önce uygulama içinden yedek alın. Cloudflare sunucusu değişmedi; yeniden deploy gerekmez.
 
 
-Bu paket Android uygulamasının tam kaynak kodunu ve mevcut Cloudflare senkronizasyon Worker kaynaklarını içerir.
-
-1) GÜNCELLEME İÇERİĞİ
-- Ana sayfada İşletme Özeti, Hızlı İşlemler'in üstünde gösterilir.
-- Muhasebe ekranında Beklenen Tahsilat'ın altında Ustadan Alacaklar ve Diğer Alacaklar tam genişlikte, açılır-kapanır bloklar halinde yer alır.
-- Arıza Kodları ana sayfasında Kombi ve Klima için ayrı Sık Gelen Şikâyetler blokları bulunur.
-- Ayarlar ve Yedekleme > Sık Gelen Şikâyet Listeleri alanından Kombi ve Klima listeleri düzenlenebilir.
-- Kombi ve Klima arıza kataloğuna .xlsx veya .csv dosyasından toplu kayıt aktarılabilir.
-- Excel/CSV başlıklarında Marka, Model ve Arıza Kodu zorunludur. Açıklama, Muhtemel Neden, Kontrol ve Çözüm, Kaynak URL, Kaynak Adı ve Model Notu isteğe bağlıdır.
-- İsteğe bağlı Cihaz Türü sütunu aynı dosyada Kombi ve Klima kayıtlarının ayrıştırılmasını sağlar.
-- Eski .xls dosyalarını önce .xlsx biçimine dönüştürün.
-- Aynı marka/model/kod eşleşmesi mevcutsa kayıt güncellenir; yinelenen satırlar tekilleştirilir.
-- Excel şablonu arıza kataloğu içe aktarma alanından indirilebilir.
-- İlk kurulum için 171 başlangıç arıza kaydı (88 Kombi, 83 Klima) bulunur. Seed işlemi mevcut aynı marka/model/kod kayıtlarını tekrar eklemez ve kullanıcının özel kayıtlarını silmez.
-
-2) GITHUB ÜZERİNDEN APK OLUŞTURMA
-- Bu paketteki tvx117 klasörünün İÇERİĞİNİ GitHub deposunun ana dizinine yükleyin. tvx117 klasörünü iç içe koymayın.
-- .github klasörünü ve içindeki workflows/build-apk.yml dosyasını mutlaka koruyun.
-- GitHub > Actions > TERMOVEX APK Build > Run workflow adımlarını çalıştırın.
-- Oluşan termovex-apk artifact paketinden termovex.apk dosyasını indirin.
-- Mevcut uygulamayı kaldırmadan üzerine güncelleyin. Önce uygulama içinden veri yedeği alın.
-
-3) CLOUDFLARE
-- cloudflare-sync klasörü mevcut Worker kaynak kodudur.
-- Bu sürümde Worker kodu değişmedi; sadece Android uygulamasını güncelliyorsanız Cloudflare'a yeniden deploy yapmanız gerekmez.
-- Worker'da ileride değişiklik yapılırsa cloudflare-sync klasöründe wrangler deploy komutu çalıştırılır.
-
-3) 1.4.23 GÖRSEL VE HIZLI MENÜ DÜZENLEMELERİ
-- Kombi ve Klima arıza kodu ekranları daha profesyonel kart, başlık, arama, marka/model/kod hiyerarşisi ve çözüm alanlarıyla yenilendi.
-- Üst çubuktaki Ayarlar butonu belirginleştirildi; ana Hızlı İşlemler menüsüne ayrıca Ayarlar kısayolu eklendi.
-- Personel Yetki ve Bağlantı kısayolu ana menüden kaldırıldı; Ayarlar ekranına taşındı.
-- Hızlı İşlemler'e Outlook kısayolu eklendi. İlk kullanımda Microsoft hesabıyla Outlook oturumu açılır. Ayarlar ekranından Outlook e-posta adresi de kaydedilebilir.
-- Outlook kısayolu Outlook web girişini açar; Microsoft Graph/OAuth posta senkronizasyonu veya uygulama içinden e-posta gönderimi bu sürümde etkin değildir.
-
-SÜRÜM: Android versionName 1.4.23 / versionCode 163.
-
-4) EXCEL ŞABLONU İNDİRME DÜZELTMESİ
-- Arıza Kodları > Excel'den arıza kodu ekle alanındaki “Excel şablonunu indir” düğmesi Android WebView'de artık Blob URL indirmesi kullanmaz.
-- Android dosya kaydetme penceresi (Storage Access Framework) açılır. Kullanıcı Downloads/İndirilenler veya Belgeler konumunu seçerek gerçek .xlsx dosyasını kaydedebilir.
-- Şablonun ilk sayfası içe aktarıcıyla uyumlu sütun başlıklarını içerir: Cihaz Türü, Marka, Model, Arıza Kodu, Arıza Açıklaması, Muhtemel Neden, Kontrol ve Çözüm, Kaynak URL, Kaynak Adı, Model Notu.
-- Tarayıcı ortamında Android yerel köprüsü yoksa Excel ile açılabilen UTF-8 CSV yedek indirmesi sunulur.
-- Excel şablonu app/src/main/assets/TERMOVEX_Ariza_Kodu_Sablonu.xlsx dosyasından kaydedilir.
-
-
-4) EXCEL ŞABLONU İNDİRME DÜZELTMESİ
-- Arıza Kodları > Excel'den arıza kodu ekle alanındaki şablon düğmesi Android WebView'de artık Blob URL indirmesi kullanmaz.
-- Android'in Dosya Kaydet penceresi açılır. Kullanıcı Downloads/İndirilenler veya Belgeler gibi bir konum seçerek gerçek .xlsx dosyasını kaydedebilir.
-- XLSX dosyası app/src/main/assets/TERMOVEX_Ariza_Kodu_Sablonu.xlsx içinden kopyalanır; ek depolama izni gerektirmez.
-- Şablonun ilk sayfası içe aktarma işleviyle uyumlu sütun başlıklarını içerir: Cihaz Türü, Marka, Model, Arıza Kodu, Arıza Açıklaması, Muhtemel Neden, Kontrol ve Çözüm, Kaynak URL, Kaynak Adı, Model Notu.
-- Masaüstü/tarayıcı kullanımında Android köprüsü bulunmazsa Excel uyumlu UTF-8 CSV yedeği indirilir.
-- Kullanıcı dosya seçiciyi iptal ederse uygulama bunu hata olarak değil, iptal olarak bildirir.
-
-
-1.4.24 YEDEKLEME VE PDF KLASÖRÜ
-- Uygulama arka plana alındığında WebView içindeki TERMOVEX verisi otomatik JSON yedeğine alınır.
-- Yedekler Belgeler/TERMOVEX/Yedek klasörüne yazılır; yeni yedek başarıyla kaydedildikten sonra tarih sırasına göre yalnızca en yeni iki yedek korunur.
-- Manuel yedekleme de aynı Yedek klasörünü kullanır.
-- Oluşturulan servis ve personel PDF dosyaları Belgeler/TERMOVEX/PDF klasörüne kaydedilir.
-- Android 10 ve üzeri cihazlarda MediaStore ile ortak Belgeler klasörü kullanılır. Android 9 ve altı sürümlerde mevcut uygulama depolama kısıtları nedeniyle uygulamaya ait Documents alanı kullanılır.
-
-
-TERMOVEX 1.4.25 değişiklikleri: Son üç otomatik/manüel yedek korunur; daha eski yedekler temizlenir. Hızlı İşlemler menüsünden Ayarlar kartı kaldırıldı (üst başlıktaki Ayarlar butonu korunur). Outlook kısayolu Android cihazda yüklü Microsoft Outlook uygulamasını açar; yüklü değilse Play Store sayfasına yönlendirir.
-
-
-TERMOVEX 1.4.26 - GENLEŞME TANKI FİYAT KATALOĞU
-- Yedek Parça ve Stok ekranına ayrı bir Genleşme Tankı Fiyat Kataloğu eklendi.
-- İlk iki ürün liste sayfasında görünen 40 ürün; marka, model ve KDV dahil fiyatıyla tedarikçi fiyat referansı olarak gösterilir.
-- Bu fiyat referansları gerçek stok miktarı oluşturmaz ve mevcut stok kayıtlarını değiştirmez.
-- Her kartta kaynak site bağlantısı bulunur. Fiyatlar kaynak sitenin değişebilen liste fiyatlarıdır; satın alma öncesinde kaynak sayfadan doğrulanmalıdır.
-
-
-TERMOVEX 1.4.27 – STOK EKRANI VE TEDARİKÇİ FİYAT TAKİBİ
--------------------------------------------------------
-- Stok giriş formu tek bir “Yeni Stok Girişi” açılır alanına taşındı; ilk açılışta kapalıdır.
-- İşletmenin gerçek stok miktarları tedarikçi fiyat kataloğundan ayrı tutulur.
-- Genleşme tankı tedarikçi kataloğu marka/model ve KDV dahil fiyatla listelenir.
-- Fiyat Güncelleme alanı eklendi. Kaynak siteyi açıp kontrol ettikten sonra ürün satırından yeni fiyat girilebilir.
-- Eski/yeni fiyat ve tarih supplierPriceHistory listesinde saklanır.
-- Tedarikçi fiyatları otomatik olarak web sitesinden çekilmez; kullanıcı kontrolü ve onayıyla güncellenir.
-- Mevcut müşteri, servis, stok ve diğer işletme kayıtları korunur.
-
-
-TERMOVEX 1.4.28 – OTOMATİK YEDEK GÜVENİLİRLİĞİ
-- Her veri kaydından sonra son doğrulanmış veritabanı anında Android tarafındaki yedek önbelleğine aktarılır.
-- Uygulama arka plana geçerken önbellekteki dolu veri kullanılarak yedek alınır; kapanışta WebView JavaScript callback süresi beklenmez.
-- Boş veya geçersiz yedekler kaydedilmez ve eski yedekler silinmez.
-- Son üç geçerli yedek korunur.
-
-TERMOVEX 1.4.58 (versionCode 198)
-- Ayarlar içindeki Personel Yetki ve Ata alanı açılır/kapanır hale getirildi; açık/kapalı tercihi cihazda korunur.
-- 2026-12-12 tarihli kullanıcı JSON fiyat kataloğu (322 kayıt, 28 marka, 19 kategori) uygulama varlıklarına eklendi.
-- Stok Yönetimi parça aramasında seçim sırası cihaz türü > marka > model > ürün adı olarak düzenlendi; tedarikçi fiyatları seçilen ürünün tam adı ve modeliyle eşleştirilir.
-- İnternet senkronizasyonunda supplierPriceCatalog kayıtları sourceKey üzerinden tekilleştirilir; elle güncellenen fiyat ve satış fiyatı alanları korunur.
-- Paket kimliği com.termovex.pro korunmuştur.
-
-
-TERMOVEX 1.4.94 – PERSONEL BAZLI AYRI SENKRONİZASYON
-- Her personel için ayrı Cloudflare Durable Object odası, erişim anahtarı ve AES-GCM şifreleme anahtarı oluşturulur.
-- Ana tablet, her personelin kendi odasına yalnızca adına atanmış servis ve randevu kayıtlarını gönderir.
-- Usta APK ilk açılışında eski ortak işletme bağlantı profilini ve eski yerel veri kopyasını temizler; kişisel davet kodu ile yeniden eşleşir.
-- Usta cihazı finans, banka, stok, diğer personel ve şirket genel ayar kayıtlarını yerel veritabanında tutmaz.
-- Ana tablet personel odalarındaki usta kayıtlarını tekrar alır ve ana veritabanıyla birleştirir.
-- Her personele özel bağlantı kodu Personel Yetki ve Ata kartından oluşturulabilir ve WhatsApp ile gönderilebilir.
-- Worker aynı /sync/{roomId} uç noktasını kullanır; her personel için ayrı roomId üretildiğinden Worker kaynak kodu değişikliği gerekmez.
+USTA İLK KURULUM GÜNCELLEMESİ (1.4.95 temel proje)
+- Ana tablet `assets/index.html` dosyasını kullanır. Usta flavor'ı `assets/index_usta.html` dosyasını yükler; böylece ana tablet giriş arayüzü ve akışı ayrı bırakılır.
+- İlk açılışta Usta doğrudan en az 6 karakterli kişisel şifresini iki kez girerek oluşturur. Ana tabletin yönetici PIN’i/şifresi istenmez.
+- Şifre kaydedildikten sonra ikinci ekranda kendisine gönderilen kişisel TVXNET1 bağlantı kodunu girer. Kod Cloudflare personel odasında doğrulanır; aynı personele ait şifreli yetki/veri kaydı alınmadan program açılmaz.
+- Sonraki açılışlarda yalnızca ustanın kendi oluşturduğu şifre istenir. Şifre Android uygulamasının özel SharedPreferences alanında PBKDF2 hash olarak saklanır.
+- Bağlantı doğrulandıktan sonraki açılışlarda yalnızca kişisel şifre istenir. Giriş sonrası kişiye özel servis/randevu ve yetki verisi otomatik eşitlenir.
+- Cloudflare Worker değişmedi; bu paket için Worker deploy gerekmez.
