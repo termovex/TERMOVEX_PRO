@@ -1,5 +1,0 @@
-TERMOVEX 1.4.98 - RANDEVU DÜZENLEME KAYIT DÜZELTMESİ
-
-Bu kaynak pakette Tablet ve Usta HTML ekranlarındaki yinelenen randevu düzenleme kayıt işleyicileri tek bir merkezi kayıt işleyicisiyle geçersiz kılınmıştır.
-Kayıt öncesi form doğrulaması, localStorage yazma/doğrulama, hata halinde değişiklikleri geri alma ve başarılı kayıt sonrası ekran yenileme eklendi.
-APK dosyaları bu ZIP içinde hazır değildir; GitHub Actions ile derlenmelidir.
