@@ -1,0 +1,14 @@
+TERMOVEX 1.4.116 - MUHASEBE, KATEGORİLER VE FATURA OKUMA
+
+- Muhasebe ekranında Beklenen Usta Tahsilatları ve Diğer Alacaklar aynı satırdaki iki sütunlu yerleşimde tutuldu; usta alacağı başlığı netleştirildi.
+- Hızlı muhasebe kategori düğmeleri, açılır-kapanır kategori seçicisiyle değiştirildi. Seçim mevcut hızlı kayıt alanına aktarılır.
+- Ayarlar > Muhasebe Ayarları bölümünden hızlı kategori adları virgülle veya satır satır düzenlenebilir.
+- Hızlı muhasebe işlemlerine kamera/fatura tarama alanı eklendi. Android ML Kit Latin metin tanıma ile fotoğraftan metin okunur; tarih, tutar ve açıklama alanları ön doldurulur. Kullanıcı Gider/Gelir türünü ve bilgileri kontrol ederek kaydı onaylar.
+- Android uygulamasına ML Kit Text Recognition bağımlılığı eklendi.
+- Tablet ve Usta HTML ekranları aynı UI düzeltmelerini içerir; finans verileri Usta cihazına senkronize edilmez.
+
+TEST DURUMU
+- Tablet ve Usta HTML içindeki tüm inline JavaScript blokları node --check ile kontrol edildi.
+- AndroidManifest.xml XML olarak doğrulandı.
+- ZIP bütünlüğü unzip -t ile kontrol edildi.
+- Bu ortamda Android SDK/Gradle çalıştırıcısı bulunmadığından APK derlemesi ve gerçek cihaz/kamera testi yapılmadı. İlk Gradle derlemesinde ML Kit bağımlılığı internetten indirilmelidir.
