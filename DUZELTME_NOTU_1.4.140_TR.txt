@@ -1,0 +1,6 @@
+TERMOVEX 1.4.140 - DÜZENLEME NOTU
+- Arıza kodları marka logoları tam kare alan içinde, eşit ölçüde gösterilir.
+- Yeni Randevu formundaki alan başlıkları büyütülüp koyulaştırıldı.
+- İlçe listesinin otomatik yüklendiğini belirten bilgilendirme metni kaldırıldı.
+- KDV %20 uygula kontrolü mavi tasarıma alındı.
+- Önceki sürümün diğer dosyaları korunmuştur.
