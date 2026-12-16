@@ -1,0 +1,10 @@
+TERMOVEX 1.4.143 – Marka logo klasörü ve otomatik dosya adı eşlemesi
+
+- app/src/main/assets/brand-logos klasörü standartlaştırıldı.
+- Kombi arıza kodları rehberindeki 59 markanın tamamı için dosya adı eşlemesi eklendi.
+- Logo yükleme sırası WEBP, PNG, JPG, JPEG olarak ayarlandı.
+- Logo bulunamazsa marka adı kartta gösterilir.
+- Logo ekleme rehberi ve marka dosya adları listesi klasöre eklendi.
+- Var olan logolar korunmuştur.
+
+Not: APK içine eklenen yeni görsellerin telefonda görünmesi için APK yeniden derlenmelidir.

@@ -16,6 +16,3 @@ Kontroller
 Sürüm
 - Tablet: versionCode 235 / versionName 1.4.97
 - Usta flavor sürümü değiştirilmedi.
-
-
-TERMOVEX 1.4.108: HTML kapanis etiketleri dosya sonuna tasindi. Istanbul ilce listesi uygulama icindeki istanbul_adres_verisi.js dosyasindan gelir. Mahalleler ilk internet baglantisinda ilce kimligiyle yuklenir ve cihazda localStorage icinde saklanir. Bu surumde mahalle verisi ilk kullanimda internet gerektirir; tam mahalle veri seti APK icine onceden gomulu degildir. Gercek cihaz testi kullanici tarafindan yapilmalidir.
