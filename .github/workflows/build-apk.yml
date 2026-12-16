@@ -1,4 +1,5 @@
-name: TERMOVEX 1.4.98 - Tablet ve Usta APK Build
+
+name: TERMOVEX - Tablet ve Usta Release APK Build
 
 on:
   workflow_dispatch:
@@ -8,6 +9,7 @@ on:
 jobs:
   build:
     runs-on: ubuntu-latest
+
     steps:
       - name: Kaynak kodu indir
         uses: actions/checkout@v4
@@ -23,20 +25,30 @@ jobs:
         with:
           gradle-version: '8.9'
 
-      - name: Tablet ve Usta APK dosyalarını oluştur
+      - name: İmza anahtarını hazırla
+        env:
+          KEYSTORE_BASE64: ${{ secrets.KEYSTORE_BASE64 }}
         run: |
-          gradle clean assembleTabletDebug assembleUstaDebug
+          echo "$KEYSTORE_BASE64" | base64 --decode > "$RUNNER_TEMP/termovex-release.jks"
 
-      - name: TERMOVEX PRO Tablet APK dosyasını yükle
+      - name: Tablet ve Usta Release APK oluştur
+        env:
+          KEYSTORE_FILE: ${{ runner.temp }}/termovex-release.jks
+          KEYSTORE_PASSWORD: ${{ secrets.KEYSTORE_PASSWORD }}
+          KEY_ALIAS: ${{ secrets.KEY_ALIAS }}
+        run: |
+          gradle clean assembleTabletRelease assembleUstaRelease
+
+      - name: TERMOVEX PRO Tablet APK yükle
         uses: actions/upload-artifact@v4
         with:
-          name: termovex-1.4.98-pro-tablet-apk
-          path: app/build/outputs/apk/tablet/debug/app-tablet-debug.apk
+          name: termovex-pro-tablet-release
+          path: app/build/outputs/apk/tablet/release/app-tablet-release.apk
           if-no-files-found: error
 
-      - name: TERMOVEX Usta APK dosyasını yükle
+      - name: TERMOVEX Usta APK yükle
         uses: actions/upload-artifact@v4
         with:
-          name: termovex-1.4.98-usta-apk
-          path: app/build/outputs/apk/usta/debug/app-usta-debug.apk
+          name: termovex-usta-release
+          path: app/build/outputs/apk/usta/release/app-usta-release.apk
           if-no-files-found: error
