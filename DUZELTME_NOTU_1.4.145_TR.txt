@@ -1,9 +1,0 @@
-TERMOVEX 1.4.145 – USTA UZMANLIK ALANLARI GÖRÜNÜM DÜZENLEMESİ
-
-- Kayıtlı Ustalar Filtrele başlığı füme (#4b4b4b), yazısı beyaz yapıldı.
-- Usta kartlarının iç boşlukları, yazıları, butonları ve kartlar arası boşluklar küçültüldü; daha az dikey alan kaplar.
-- Bizimle Çalışmayan Kombi ve Klima Ustaları başlığı sarı zemin ve siyah yazı olarak düzenlendi.
-- Diğer mevcut personel kayıtları ve işlevleri korunmuştur.
-
-Sürüm: 1.4.145
-Bu ZIP proje kaynak dosyasıdır; APK ayrıca derlenmelidir.
