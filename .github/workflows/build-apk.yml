@@ -4,7 +4,8 @@ name: TERMOVEX - Tablet ve Usta Release APK Build
 on:
   workflow_dispatch:
   push:
-    branches: [ main ]
+    branches:
+      - main
 
 jobs:
   build:
@@ -28,10 +29,17 @@ jobs:
       - name: İmza anahtarını hazırla
         env:
           KEYSTORE_BASE64: ${{ secrets.KEYSTORE_BASE64 }}
+        shell: bash
         run: |
-        run: |
+          set -euo pipefail
+          if [ -z "$KEYSTORE_BASE64" ]; then
+            echo "HATA: KEYSTORE_BASE64 GitHub Secret boş."
+            exit 1
+          fi
           printf '%s' "$KEYSTORE_BASE64" | base64 --decode > "$RUNNER_TEMP/termovex-release.jks"
           test -s "$RUNNER_TEMP/termovex-release.jks"
+          echo "İmza dosyası hazır."
+
       - name: Tablet ve Usta Release APK oluştur
         env:
           KEYSTORE_FILE: ${{ runner.temp }}/termovex-release.jks
