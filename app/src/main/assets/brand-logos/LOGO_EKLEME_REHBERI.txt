@@ -1,0 +1,17 @@
+TERMOVEX – MARKA LOGOLARI
+
+Kombi Arıza Kodları marka kartlarında logolar bu klasörden okunur.
+Yeni logo eklemek için dosyayı bu klasöre kopyalayın ve marka adının dosya adını kullanın.
+
+Dosya adı örnekleri (Türkçe karakterler sadeleştirilir):
+- De Dietrich  -> de-dietrich.webp
+- E.C.A.       -> e-c-a.webp
+- İmmergas     -> immergas.webp
+- Demirdöküm   -> demirdokum.webp
+- Brötje       -> brotje.webp
+- Ünmak        -> unmak.webp
+
+Desteklenen biçimler: .webp, .png, .jpg, .jpeg (öncelik bu sıradadır).
+Örnek: bosch.webp veya bosch.png
+
+ÖNEMLİ: Logoyu ekledikten sonra uygulama içindeki görünmesi için güncel Android uygulamasının yeniden derlenip kurulması gerekir. APK içine gömülü assets klasörü, telefondaki uygulama çalışırken bilgisayardan sonradan eklenen dosyaları kendiliğinden göremez. Bu ZIP, logoları projeye koyacağınız doğru klasörü ve tüm 59 marka için otomatik dosya adı eşlemesini hazırlar.
