@@ -1,0 +1,7 @@
+TERMOVEX 1.4.157 - İstenen arayüz düzenlemeleri
+
+- Personel Yetki Ata ekranında üç ayrı usta grubu: bizimle çalışan kombi/klima ustaları, çalışmayan kombi/klima ustaları ve diğer ustalar.
+- Hızlı İşlemler alanında Arıza Kodları kısayolunun yanına Arşiv eklendi.
+- Ayarlar düğmesinin sonunda uygulama sürümü gösterilir.
+- 1.4.156 füme ve koyulaştırılmış gri renk düzeni korundu.
+- Takvim bölümüne bu sürümde dokunulmadı.
