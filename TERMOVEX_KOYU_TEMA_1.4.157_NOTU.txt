@@ -1,0 +1,8 @@
+TERMOVEX 1.4.157 - KOYU TEMA DUZELTME
+
+Bu paket, yuklenen TERMOVEX_PRO kaynak ZIP'i temel alir.
+Koyu tema stili index.html ve index_usta.html dosyalarinin GERCEK ana HTML head bolumune eklenmistir.
+Onceki paketteki gibi JavaScript icindeki HTML sablonlarina ekleme yapilmaz.
+Sayfa duzeni, islevler ve kayit verisi kodlari degistirilmemistir.
+Tablet versionCode: 249 / versionName: 1.4.157
+Usta versionCode: 265 / versionName: 1.4.157-USTA
