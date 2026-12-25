@@ -1,9 +1,0 @@
-TERMOVEX-PRO 1.4.146 - Kombi arıza katalogu model listeleri
-
-- Kullanıcının sağladığı Airfel, Alarko, Altus, Arçelik, Ariston, Auer, Bautherm ve Baxi modelleri ilgili marka sayfalarına eklendi.
-- Marka kartlarındaki model sayıları yeni model kataloğunu da kapsar.
-- Henüz arıza kodu kaydı olmayan modeller listede gösterilir ve açıkça "Arıza kodları henüz eklenmedi" olarak belirtilir.
-- Mevcut arıza kodu kayıtları korunmuştur; yeni arıza kodu/açıklaması uydurulmamıştır.
-- Kullanıcının "Baoutherm" başlığı mevcut marka listesinde "Bautherm" olarak geçtiği için Weston modeli Bautherm altında eşleştirilmiştir.
-- Kaynak: TERMOVEX 1.4.145; yalnızca arıza kataloğunun model listesi görünümü güncellendi.
-- APK derlenmedi; bu teslimat kaynak ZIP'idir.
