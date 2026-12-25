@@ -1,6 +1,0 @@
-TERMOVEX 1.4.139 - Arıza kodları rehberi marka logoları
-
-- Ana ekranda Kombi Arıza Kodları ve Klima Arıza Kodları başlıkları güncellendi.
-- Kombi marka seçim ekranına kullanıcının gönderdiği 14 marka logosu eklendi.
-- Bu markalar henüz arıza kodu/model kaydı olmasa da marka seçim ekranında görünür; içerik sonraki aşamada eklenecektir.
-- Marka seçildiğinde ilgili marka için model sayfasına geçilir.
