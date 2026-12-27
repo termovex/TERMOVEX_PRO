@@ -1,0 +1,12 @@
+<resources>
+    <style name="AppTheme" parent="@android:style/Theme.Material.Light.NoActionBar">
+        <item name="android:fontFamily">sans</item>
+        <item name="android:colorAccent">#E77C24</item>
+        <item name="android:navigationBarColor">#0E233F</item>
+        <item name="android:statusBarColor">#0E233F</item>
+        <item name="android:windowLightStatusBar">false</item>
+        <item name="android:windowSplashScreenBackground">#FFFFFF</item>
+        <item name="android:windowSplashScreenAnimatedIcon">@drawable/tvx_app_icon_foreground</item>
+        <item name="android:windowSplashScreenIconBackgroundColor">#0E233F</item>
+    </style>
+</resources>
