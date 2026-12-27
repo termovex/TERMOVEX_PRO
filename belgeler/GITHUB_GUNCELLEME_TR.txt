@@ -1,0 +1,12 @@
+TERMOVEX PRO 1.4.177 - GitHub proje düzeni
+
+Kök klasörler:
+- .github/ : GitHub Actions, iki imzalı APK derlemesi.
+- app/ : Tablet ve Usta kaynak kodları, görseller, kataloglar.
+- cloudflare-sync/ : Mevcut senkronizasyon sunucu kaynakları.
+- belgeler/ : Kurulum belgeleri; arsiv/ altında derlemede kullanılmayan eski geliştirme yardımcıları.
+
+Kökte kalması gereken dosyalar: build.gradle, settings.gradle, gradle.properties, .gitignore.
+
+GitHub Desktop ile repo bir kez bilgisayara klonlanabilir. ZIP içinden çıkan dosyaları repo köküne kopyalayın; .git klasörünü silmeyin. Changes ekranında dosyaları inceleyin, commit edin ve push yapın.
+Sonraki güncellemelerde yalnızca değişen dosyalar aynı konumlarına kopyalanabilir. Android imza anahtarı ve GitHub Secrets değiştirilmemelidir.
