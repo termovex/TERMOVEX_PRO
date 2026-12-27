@@ -1,6 +1,0 @@
-TERMOVEX 1.4.169 - MUHASEBE GRAFIK METIN KONTRASTI
-
-- Muhasebe gelir/gider raporundaki pasta grafik, merkez toplamı, gelir/gider lejantı ve tutarları koyu siyaha sabitlendi.
-- Dönem grafiğindeki etiketler, değerler ve açıklamalar koyu siyaha sabitlendi.
-- Açık zeminlerde metin opaklığı ve WebView metin dolgusu zorlandı; gelir/gider renk noktaları korundu.
-- Düzeltme hem index.html hem de personel/usta sürümünün yüklediği index_usta.html dosyasına uygulandı.
