@@ -1,0 +1,24 @@
+name = "termovex-sync"
+main = "src/index.js"
+compatibility_date = "2026-12-10"
+workers_dev = true
+
+[[durable_objects.bindings]]
+name = "TERMOVEX_ROOMS"
+class_name = "TermovexRoom"
+
+[[migrations]]
+tag = "v1"
+new_sqlite_classes = ["TermovexRoom"]
+
+[[durable_objects.bindings]]
+name = "TERMOVEX_META_VAULT"
+class_name = "TermovexMetaVault"
+
+[[migrations]]
+tag = "v2"
+new_sqlite_classes = ["TermovexMetaVault"]
+
+[vars]
+META_GRAPH_VERSION = "v27.0"
+META_REDIRECT_URI = "https://termovex-sync.tolcaytetikel.workers.dev/meta/callback"
