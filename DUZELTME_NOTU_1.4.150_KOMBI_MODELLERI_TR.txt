@@ -1,5 +1,0 @@
-TERMOVEX 1.4.150 – KOMBI MODEL KATALOĞU GÜNCELLEMESİ
-
-- Kullanıcının sağladığı Dizayn, E.C.A., Falke, Ferroli, Immergas, Lambert, Protherm, Sanica, Viessmann, Vestel, Vaillant, Termodinamik, Termoteknik, Thermex ve Warmhaus model listeleri kombi arıza ekranındaki model kataloğuna eklendi.
-- Bu ekleme model seçimi içindir. Kullanıcı mesajında bu modeller için arıza kodu/açıklaması verilmediğinden, yeni modellere sahte veya tahmini arıza kodu eklenmedi.
-- Mevcut arıza kayıtları ve diğer uygulama dosyaları korunmuştur.
