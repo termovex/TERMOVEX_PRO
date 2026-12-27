@@ -1,0 +1,4 @@
+TERMOVEX 1.4.153
+- Yedek geri yükleme sırasında mevcut personel yetki atamaları korunur.
+- Yedekteki diğer ayarlar yüklenirken mevcut personel hesap/yetki kayıtları öncelikli tutulur.
+- Yedek geri yükleme sonrası uygulama ayarlarının renk/sınıf düzeni kaynak koddan yeniden uygulanır.

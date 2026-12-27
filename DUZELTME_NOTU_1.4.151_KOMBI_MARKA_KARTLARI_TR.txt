@@ -1,0 +1,8 @@
+TERMOVEX 1.4.151 – KOMBI ARIZA KODLARI MARKA KARTLARI
+
+- Kombi Arıza Kodları marka seçim alanı görsel kart düzenine geçirildi.
+- Her marka kartında ortak, sade kombi cihazı illüstrasyonu kullanılır.
+- Marka adına/kartına dokunulduğunda kart açılır ve mevcut model listesi görünür.
+- Model ve arıza kodu detaylarının mevcut açılır yapısı korunmuştur.
+- Düzenleme hem ana uygulama (index.html) hem Usta uygulaması (index_usta.html) arayüzüne uygulanmıştır.
+- Cihaz görseli yerel SVG varlığıdır; internet bağlantısı gerektirmez.

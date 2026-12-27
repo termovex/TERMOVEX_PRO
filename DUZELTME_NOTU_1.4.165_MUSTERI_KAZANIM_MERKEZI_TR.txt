@@ -1,0 +1,32 @@
+TERMOVEX 1.4.165 – MÜŞTERİ KAZANIM MERKEZİ KAPSAMLI DÜZENLEME
+
+BU SÜRÜMDE YENİDEN DÜZENLENEN AKIŞ
+1. Genel Bakış: Aranacak kelime, anahtar kelime havuzu, açık müşteri adayı ve onay bekleyen reklam sayaçları; iş akışı adımları.
+2. Aranacak Kelimeler: Hizmet ve ilçe seçerek toplu arama görevi üretme; tek tek ifade ekleme; Google aramasını yeni sekmede açma; araştırıldı işaretleme; seçilen ifadeyi anahtar kelime havuzuna aktarma; CSV dışa aktarma.
+3. Anahtar Kelime Havuzu: Hizmet, ilçe, müşteri türü, doğrulanmış aylık hacim, rekabet ve kaynak bilgileri; Google'da arama, düzenleme, silme ve CSV dışa aktarma.
+4. Müşteri Adayları: Firma/kişi, hizmet ihtiyacı, ilçe, telefon, web kaynağı, notlar ve takip durumu kaydı.
+5. Reklam Taslakları: Kampanya adı, hizmet, bireysel/kurumsal hedef, ilçe, ilişkili anahtar kelime, günlük bütçe, birden fazla başlık, açıklamalar, son URL ve çağrı metni. Taslakları düzenleme, kopyalama, işletme içinde onaylama/reddetme ve manuel yayınlandı olarak işaretleme.
+6. Google Ads: Hesap ve kampanya plan bilgileri yerel kaydedilir; Google Ads ve Keyword Planner sayfaları manuel açılır.
+7. Yerel Ayarlar: İşletme bilgileri, hedef ilçeler, varsayılan bütçe ve JSON yedekleme/geri yükleme.
+
+ÖNEMLİ DÜZELTMELER
+- Önceki sürümde HTML formunun yerleşik `name` özelliği ile çakışabilecek `form.name` erişimi kullanılıyordu. Yeni sürüm tüm form değerlerini `form.elements.namedItem(...)` üzerinden alır; müşteri adı ve kampanya adı gibi alanların boş/yanlış kaydedilmesi sorunu giderildi.
+- Aranacak kelime kuyruğu ile araştırılmış anahtar kelime havuzu artık ayrı veri kümeleridir ve birbirine aktarım yapılabilir.
+- Eski `keywords`, `leads`, `campaigns`, `runs` ve ayarlar silinmez. Eski reklam metni `descriptions` alanı boşsa geriye dönük uyumluluk için açıklama olarak gösterilir.
+- Mevcut müşteri kazanım yedekleri korunur; yeni `searchQueue` alanı eksik yedeklerde boş liste olarak başlatılır.
+- Tablet içi müşteri kazanım kayıtları yerel kalır. Bu modül Google/Meta API veya bulut bağlantısı kurmaz.
+
+ENTEGRASYON SINIRI
+- Google araması yeni sekmede manuel açılır. Arama hacmi, rekabet, teklif tahmini veya rakip verisi otomatik çekilmez.
+- Google Ads taslak onayı Google hesabına yayın göndermez. Son yayın Google Ads panelinde manuel yapılır.
+- Meta işlemleri Meta Business Suite üzerinden manuel yürütülür.
+
+SÜRÜM
+- Tablet versionCode: 257
+- Tablet versionName: 1.4.165
+- Usta uygulaması sürümü değiştirilmedi.
+
+TEST
+- index.html içindeki 19 JavaScript bloğu Node.js sözdizimi kontrolünden geçirildi.
+- Müşteri Kazanım Merkezi sekmeleri, arama kuyruğundan anahtar kelimeye aktarım, müşteri adayı kaydı ve reklam taslağı kaydı için fonksiyonel duman testleri yapıldı.
+- Android APK bu ortamda derlenmedi. GitHub Actions ile APK oluşturulmalı ve tablette kurulup gerçek kullanım testi yapılmalıdır.

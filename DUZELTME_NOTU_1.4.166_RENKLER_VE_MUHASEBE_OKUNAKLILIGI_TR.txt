@@ -1,0 +1,17 @@
+TERMOVEX 1.4.166 – RANDEVU RENKLERİ VE MUHASEBE OKUNAKLILIĞI
+
+- Randevuyu Kaydet: kırmızı.
+- Temizle: sarı.
+- Ustaya Ata: yeşil.
+- TSF: sarı.
+- Tamamlandı: mor.
+- Düzenle: mavi.
+- Uygulama içindeki ana başlıklar sarı zemin ve koyu yazı ile belirginleştirildi.
+- Muhasebe / Bekleyen Ödemeler müşteri ve iş isimleri koyu renge alındı.
+- Bekleyen usta tahsilatları içindeki açıklama metinlerinin kontrastı artırıldı.
+- Parça Gideri ve Diğer Gider başlıkları siyah yapıldı.
+- Gelir/Gider raporu, grafik ve lejant yazıları siyah/koyu renge alındı.
+- Muhasebe ekranı yeniden çizildiğinde açılmış ayrıntı panellerinin açık/kapalı durumu korunur; iç içe açılır panel tıklamaları üst paneli kapatmaz.
+- Mevcut kayıtlar ve yerel tablet depolama düzeni korunmuştur.
+
+Bu paket kaynak projedir; APK ayrıca derlenip cihazda doğrulanmalıdır.

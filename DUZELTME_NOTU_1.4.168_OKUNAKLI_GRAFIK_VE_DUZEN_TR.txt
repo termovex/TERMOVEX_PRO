@@ -1,0 +1,9 @@
+TERMOVEX 1.4.168 – Grafik ve ekran okunaklılığı / düzenleme
+
+- Muhasebe pasta grafiği, gelir-gider açıklamaları, yüzde değerleri ve alt dönem grafiğindeki açık zeminli metinler koyu renge alındı.
+- Muhasebe ve yaklaşan ödemeler bölümündeki açık renkli kartların metin kontrastı iyileştirildi.
+- Takvim ay başlığı sarı renkte vurgulandı.
+- Müşteri kartı aksiyon düğmelerinde mavi ve kırmızı ayrımı güçlendirildi.
+- Mobil ekranda grafik alanlarının taşmaması için genişlik ve hizalama iyileştirmeleri eklendi.
+
+Not: Bu paket kaynak dosyaları içerir; APK derlemesi ayrıca yapılmalıdır.

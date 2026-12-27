@@ -1,0 +1,22 @@
+TERMOVEX 1.4.160 — TÜM UYGULAMADA REFERANS KOYU TEMA
+
+Kullanıcının sağladığı termovex_musteri_kazanim_merkezi.html dosyasındaki tasarım
+referans alınarak tablet yönetim uygulamasının tüm ekranlarına ortak koyu tema
+katmanı eklendi.
+
+Renk paleti:
+- Ana zemin: #10120f
+- Ana kart: #191d18
+- İkincil kart/kontrol: #20251f
+- Kenarlık: #30382e
+- Ana metin: #f1f3ed
+- İkincil metin: #a0aa99
+- Haki vurgu: #89945a
+- Açık haki: #aab77a
+- Durum renkleri: yeşil #55bd83, amber #e7b65e, kırmızı #dc7770
+
+Global tema CSS'i index.html head bölümüne eklendi; mevcut modül işlevleri ve
+veri modeli değiştirilmedi. Usta flavor sürümü değiştirilmedi; tablet sürümü
+1.4.160 / versionCode 253 olarak artırıldı.
+
+Bu paket kaynak koddur. APK derlemesi GitHub Actions üzerinden yapılmalıdır.

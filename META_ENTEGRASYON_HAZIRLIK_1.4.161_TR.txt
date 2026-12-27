@@ -1,0 +1,7 @@
+TERMOVEX META ENTEGRASYONU – ÖN HAZIRLIK 1.4.161
+
+Hazır: Worker OAuth connect/callback, tek kullanımlık state kontrolü, Meta bağlantı durum endpointi, webhook doğrulama endpointi, yeni Meta Durable Object vault, uygulamada Instagram & Facebook sekmesi ve bağlantı kontrolleri.
+
+Henüz yapılamayanlar: Meta App ID/App Secret olmadığı için OAuth gerçek hesapta denenemez. Meta geliştirici kaydı, ürün/izin etkinleştirmesi, webhook aboneliği, Business Verification ve App Review kullanıcı tarafından Meta panelinde tamamlanmalıdır. Sonrasında gerçek hesapta test edip eksik izinleri tamamlayacağız.
+
+Not: Webhook imzası doğrulanır fakat bu hazırlık sürümünde gelen olaylar henüz işlenip müşteri adayına dönüştürülmez. Profil ziyaretçilerinin isim listesi Meta API tarafından sunulmaz.

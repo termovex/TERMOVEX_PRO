@@ -1,0 +1,28 @@
+TERMOVEX 1.4.151 – TABLET + USTA APK DERLEME
+
+Bu proje iki ayrı APK üretir:
+- Tablet: com.termovex.pro — versionCode 244 / versionName 1.4.151
+- Usta: com.termovex.pro.usta — versionCode 260 / versionName 1.4.151-USTA
+
+ÖNEMLİ İMZA NOTU
+Yeni APK'lar bilgisayarınızda oluşturduğunuz termovex-release.jks anahtarıyla imzalanmalıdır.
+Keystore dosyasını ve parolalarını kimseyle paylaşmayın. Güvenli bir yerde ikinci kopyasını saklayın.
+
+ANDROID STUDIO İLE
+1. ZIP'i bilgisayarda yeni bir klasöre çıkarın.
+2. Android Studio > Open ile içindeki TERMOVEX proje klasörünü açın.
+3. Gradle senkronizasyonunun tamamlanmasını bekleyin.
+4. Build Variants panelinden önce tabletRelease seçin.
+5. Build > Generate Signed Bundle / APK > APK yolunu açın.
+6. app modülünü seçin; mevcut termovex-release.jks dosyanızı ve termovex alias'ını seçin.
+7. Parolayı yalnızca Android Studio penceresine girin; sohbet içinde paylaşmayın.
+8. Release APK üretin. Ardından Build Variants'tan ustaRelease seçip aynı işlemi tekrarlayın.
+
+ÇIKTI
+Tablet APK: app/build/outputs/apk/tablet/release/
+Usta APK: app/build/outputs/apk/usta/release/
+
+KURULUM GÜVENLİĞİ
+Yeni anahtar eski uygulamanın imzasıyla aynı olmadığı için mevcut uygulamanın üzerine kurulum reddedilebilir.
+Tablet/usta uygulamasını kaldırmadan önce yedek dosyalarının açılabilir olduğundan emin olun.
+İlk önce yedekli test cihazında deneyin; ardından tablet ve usta cihazlarına kurun.

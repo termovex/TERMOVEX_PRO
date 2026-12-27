@@ -1,0 +1,9 @@
+TERMOVEX 1.4.162 – BEYAZ ZEMİN METİNLERİ
+
+- Ana tablet uygulamasında yalnızca beyaz/açık zemin üzerinde kalan metinlerin siyah görünmesi sağlandı.
+- Koyu zeminlerdeki beyaz yazılar ve mevcut koyu tema renkleri korundu.
+- Usta sürümünün HTML dosyası değiştirilmedi.
+- Yazdırılabilir servis/muhasebe belgelerinin düzeni değiştirilmedi.
+- Tablet sürümü 1.4.162 / versionCode 255 olarak güncellendi.
+
+Not: Bu paket kaynak koddur; APK GitHub Actions üzerinden derlenmelidir.

@@ -1,0 +1,9 @@
+TERMOVEX 1.4.147 – BAYKAN KOMBİ MODELLERİ
+
+Kombi Arıza Kodları > Baykan marka kartına aşağıdaki kullanıcı tarafından sağlanan modeller eklendi:
+AY; Güneş Akıllı [SUNSMART]; Güneş Premix; Lena; Mars; Naila Plus; Saturn Premix; SKY; Yildizplus.
+
+Bu ekleme model kataloğuna yapılmıştır. Bu modeller için doğrulanmış arıza kodu oluşturulmamıştır; mevcut arıza kodları korunmuştur.
+
+Önceki sürüm: 1.4.146_KOMBI_ARIZA_MODELLERI
+APK derlenmedi; bu paket kaynak projedir.

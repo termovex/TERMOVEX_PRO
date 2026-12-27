@@ -1,0 +1,2 @@
+1.4.170 Muhasebe okunaklılık düzeltmesi
+Muhasebe > Beklenen Usta Tahsilatları alanında Parça Gideri, Diğer Gider, Bekleyen Ödemeler, aylık usta/iş satırları ve beyaz ödeme kartlarının metinleri siyaha sabitlendi. Butonların beyaz yazıları korunmuştur. index.html ve index_usta.html dosyalarına son CSS katmanı olarak uygulandı.
