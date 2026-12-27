@@ -1,8 +1,0 @@
-TERMOVEX 1.4.118 – Muhasebe hızlı işlem ve usta gider alanı düzeltmeleri
-
-- Muhasebe hızlı kategori seçimi, tıklama/olay yakalama sorunlarını önlemek için çalışan yerel açılır listeye dönüştürüldü. Seçim hızlı kayıt alanına doğrudan aktarılır.
-- Fatura/fiş tara düğmesinde kamera yönü (environment) belirtilerek dosya seçici kamera yakalamaya yönlendirildi; OCR akışı korundu.
-- Beklenen usta tahsilatları bölümünde Parça Gideri ve Diğer Gider için ayrı, geniş satırlar ve doğrudan tutar alanları eklendi. Usta seçimi ve kaydetme mevcut alacak düşüm mantığını kullanır.
-- Ayarlar bölümleri üç sütunlu yerleşim ve daha canlı renklerle düzenlendi; küçük ekranlarda iki sütun/tek sütuna uyum sağlar.
-
-Otomatik kaynak kontrolleri: JS sözdizimi ve ZIP bütünlüğü. Gerçek cihaz kamera testi ve APK derlemesi kullanıcı ortamında yapılmalıdır.
