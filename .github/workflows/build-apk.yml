@@ -1,4 +1,4 @@
-name: TERMOVEX 1.4.151 - Tablet ve Usta İmzalı Release APK
+name: TERMOVEX 1.4.175 - Tablet ve Usta İmzalı Release APK
 
 on:
   workflow_dispatch:
@@ -44,16 +44,34 @@ jobs:
           KEY_ALIAS: ${{ secrets.KEY_ALIAS }}
         run: gradle clean assembleTabletRelease assembleUstaRelease
 
+      - name: APK imzalarını doğrula ve parmak izlerini göster
+        shell: bash
+        run: |
+          set -euo pipefail
+          SDK_ROOT="${ANDROID_HOME:-${ANDROID_SDK_ROOT:-}}"
+          APKSIGNER="$(command -v apksigner || true)"
+          if [ -z "$APKSIGNER" ] && [ -n "$SDK_ROOT" ] && [ -d "$SDK_ROOT/build-tools" ]; then
+            APKSIGNER="$(find "$SDK_ROOT/build-tools" -type f -name apksigner | sort -V | tail -n 1)"
+          fi
+          if [ -z "$APKSIGNER" ]; then
+            echo "::warning::apksigner bulunamadı; APK sertifika parmak izi gösterilemedi."
+          else
+            echo "Tablet APK imzası:"
+            "$APKSIGNER" verify --print-certs app/build/outputs/apk/tablet/release/app-tablet-release.apk
+            echo "Usta APK imzası:"
+            "$APKSIGNER" verify --print-certs app/build/outputs/apk/usta/release/app-usta-release.apk
+          fi
+
       - name: TERMOVEX PRO Tablet APK yükle
         uses: actions/upload-artifact@v4
         with:
-          name: termovex-1.4.151-pro-tablet-release
+          name: termovex-1.4.175-pro-tablet-release
           path: app/build/outputs/apk/tablet/release/app-tablet-release.apk
           if-no-files-found: error
 
       - name: TERMOVEX Usta APK yükle
         uses: actions/upload-artifact@v4
         with:
-          name: termovex-1.4.151-usta-release
+          name: termovex-1.4.175-usta-release
           path: app/build/outputs/apk/usta/release/app-usta-release.apk
           if-no-files-found: error
