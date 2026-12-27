@@ -1,7 +1,0 @@
-TERMOVEX 1.4.142 - KOMBİ ARIZA KODLARI MARKA LİSTESİ
-
-- Kombi arıza kodları marka seçimi, kullanıcının gönderdiği 59 markalık listeye göre, Türkçe alfabetik sırada güncellendi.
-- Marka isimleri Türkçe alfabetik sıraya göre sıralandı.
-- Önceden kayıtlı arıza verileriyle marka eşleştirmesi için E.C.A./ECA ve İmmergas/Immergas adları eşleştirildi.
-- Logosu bulunan markalarda mevcut logo görselleri korunur; diğer markalar marka adı kartı ile gösterilir.
-- Marka kartına dokunulduğunda ilgili markanın model/kod ekranı açılır. Henüz içerik verisi olmayan markaların model ve arıza kayıtları, gönderilecek marka içerikleriyle doldurulacaktır.
